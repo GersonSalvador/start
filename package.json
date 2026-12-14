@@ -25,5 +25,11 @@
   },
   "jest": {
     "preset": "react-native"
+  },
+  "resolutions": {
+    "**/shell-quote": "^1.12.0",
+    "**/form-data": "^2.5.7",
+    "**/qs": "^6.17.2",
+    "**/on-headers": "^1.1.0"
   }
 }
